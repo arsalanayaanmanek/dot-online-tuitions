@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOT Online Tuition</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #1a1a1a;
+            color: #f5f5f5;
+        }
+        header {
+            background-color: #5C4033; /* Woody brown */
+            color: #f5f5f5;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+        nav {
+            background-color: #000000;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: #f5f5f5;
+            padding: 16px 25px;
+            display: inline-block;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        nav a:hover {
+            background-color: #3e2c23;
+            color: #FFD700;
+        }
+        section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+        section h2 {
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #FFD700;
+        }
+        .courses-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .course {
+            background-color: #3e2c23;
+            padding: 25px 20px;
+            border-radius: 12px;
+            width: 260px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.7);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .course:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.8);
+        }
+        .course i {
+            font-size: 50px;
+            margin-bottom: 15px;
+            color: #FFD700;
+        }
+        .call-section {
+            background-color: #5C4033;
+            padding: 40px 20px;
+            border-radius: 12px;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+        }
+        .call-section h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        .call-section p {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+        }
+        .call-section a {
+            color: #f5f5f5;
+            background-color: #000000;
+            padding: 12px 25px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+        .call-section a:hover {
+            background-color: #FFD700;
+            color: #000000;
+        }
+        footer {
+            background-color: #000000;
+            color: #f5f5f5;
+            text-align: center;
+            padding: 25px 20px;
+        }
+        a {
+            color: #f5f5f5;
+            text-decoration: none;
+        }
+        a:hover {
+            color: #FFD700;
+        }
+        @media(max-width: 768px){
+            .courses-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>DOT Online Tuition</h1>
+</header>
+
+<nav>
+    <a href="#courses">Courses</a>
+    <a href="#call">Sign Up</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="courses">
+    <h2>Our Courses</h2>
+    <div class="courses-container">
+        <div class="course">
+            <i class="fas fa-square-root-alt"></i>
+            <h3>Mathematics</h3>
+            <p>Master Pure Maths, Applied Maths, and problem-solving techniques for A-Level and IGCSE.</p>
+        </div>
+
+        <div class="course">
+            <i class="fas fa-book"></i>
+            <h3>English</h3>
+            <p>Enhance grammar, comprehension, essay writing, and literature skills for school and exams.</p>
+        </div>
+
+        <div class="course">
+            <i class="fas fa-globe"></i>
+            <h3>Geography</h3>
+            <p>Explore physical and human geography concepts with real-world examples and case studies.</p>
+        </div>
+
+        <div class="course">
+            <i class="fas fa-briefcase"></i>
+            <h3>Business</h3>
+            <p>Learn business principles, management concepts, and entrepreneurial skills for success.</p>
+        </div>
+
+        <div class="course">
+            <i class="fas fa-calculator"></i>
+            <h3>Accounting</h3>
+            <p>Understand financial statements, bookkeeping, and essential accounting techniques.</p>
+        </div>
+
+        <div class="course">
+            <i class="fas fa-chart-line"></i>
+            <h3>Economics</h3>
+            <p>Study micro and macroeconomics concepts, market behavior, and real-world economic analysis.</p>
+        </div>
+    </div>
+</section>
+
+<section id="call">
+    <h2>Sign Up for Classes</h2>
+    <div class="call-section">
+        <h3>Ready to Learn?</h3>
+        <p>Give us a call to sign up for any of our courses. Our team is ready to guide you to academic success!</p>
+        <a href="tel:0783773577"><i class="fas fa-phone"></i> Call Now: 0783 773 577</a>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:ayaanmanek@gmail.com">ayaanmanek@gmail.com</a></p>
+    <p>Phone: 0783 773 577</p>
+</section>
+
+<footer>
+    &copy; 2025 DOT Online Tuition
+</footer>
+
+</body>
+</html>
